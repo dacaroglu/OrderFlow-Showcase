@@ -4,7 +4,7 @@
 
 I built OrderFlow because the first question I ask when I walk up to a printer is “What can I put on this plate?” A list of orders makes me open each sale and count parts by hand. OrderFlow groups compatible parts across orders, checks the material on hand and keeps track of who needs each piece.
 
-![OrderFlow production queue showing five open orders, 12 units to assemble and one material shortage](images/queue-desktop.png)
+![OrderFlow production queue showing five open orders, 12 units to assemble and one material shortage](https://raw.githubusercontent.com/dacaroglu/OrderFlow-Showcase/main/images/queue-desktop.png)
 
 ## From products to parts
 
@@ -19,13 +19,13 @@ In this example, **five orders** contain three different products. Each needs th
 
 Twelve baskets take 264 g of PETG. With 200 g on the shelf, the operator needs another **64 g**. The queue also accounts for finished parts on hand. Five Sakura hides require just four new bases because one is already in stock.
 
-![Components view with four bases to print, one in stock, and a shortage for the twelve baskets](images/components-desktop.png)
+![Components view with four bases to print, one in stock, and a shortage for the twelve baskets](https://raw.githubusercontent.com/dacaroglu/OrderFlow-Showcase/main/images/components-desktop.png)
 
 ## On the shop floor
 
 | Check demand | Plan a batch | See a new sale |
 | :---: | :---: | :---: |
-| ![Mobile queue identifying a 64 gram shortage](images/queue-phone.png) | ![Mobile batch planner for a selection of Sakura parts](images/plan-phone.png) | ![Simulated sale showing products, destination and total](images/alert-phone.png) |
+| ![Mobile queue identifying a 64 gram shortage](https://raw.githubusercontent.com/dacaroglu/OrderFlow-Showcase/main/images/queue-phone.png) | ![Mobile batch planner for a selection of Sakura parts](https://raw.githubusercontent.com/dacaroglu/OrderFlow-Showcase/main/images/plan-phone.png) | ![Simulated sale showing products, destination and total](https://raw.githubusercontent.com/dacaroglu/OrderFlow-Showcase/main/images/alert-phone.png) |
 
 The planner separates **reserved** material from **used** material. Imagine receiving 100 g, planning all 12 baskets and then losing two prints partway through.
 
